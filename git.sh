@@ -1,8 +1,8 @@
 #!/bin/bash
-GREEN = '\033[0;32m'
-BLUE  = '\033[0;34m'
-YELLOW = '\133[1;33m'
-NC = '\033[0m'
+GREEN='\033[0;32m'
+BLUE='\033[0;34m'
+YELLOW='\133[1;33m'
+NC='\033[0m'
  
 # Mostrar estado
 git status
@@ -29,4 +29,4 @@ if [ $? -eq 0 ] ; then
 	echo -e "${GREEN} ¡Respaldo completado con exito!${NC}"
 else
 	echo -e "${YELLOW} Hubo un error al subir realiza manualmente un git push --force"
-
+fi
