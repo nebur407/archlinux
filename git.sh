@@ -22,7 +22,7 @@ fi
 
 git commit -m "$COMMIT_MSG"
 
-echo -e "${BLUE}[*]Subiendo a Github...$(NC)"
+echo -e "${BLUE}[*]Subiendo a Github...${NC}"
 git push -u origin main --force
  
 if [ $? -eq 0 ] ; then 
