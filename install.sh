@@ -22,11 +22,11 @@ fi
 
 # 3. Instalar paquetes oficiales 
 echo "[+] Instalando herramientas de seguridad y sistema..."
-sudo pacman -S --needed --noconfirm -< pkglist_native.txt
+sudo pacman -S --needed --noconfirm -< pkglist_nativelist.txt
 
 # 4. Instalar paquetes AUR 
 echo "[+] Instalar herramientas AUR..."
-yay -S --needed --noconfirm -< pkglist_aur.txt
+yay -S --needed --noconfirm -< pkglist_aurlist.txt
 
 # 5. Instalar ZSH
 echo "[+] Configurando ZSH... "
